@@ -1,0 +1,239 @@
+Chat 0411: reclamação
+
+[09:00] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:00] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 755750)
+[09:02] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:02] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 275947)
+[09:04] Cliente: Esse atendimento é uma vergonha.
+[09:04] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 787502)
+[09:06] Cliente: Esse atendimento é uma vergonha.
+[09:06] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 407319)
+[09:08] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:08] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 824286)
+[09:10] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[09:10] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 281663)
+[09:12] Cliente: Esse atendimento é uma vergonha.
+[09:12] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 636441)
+[09:14] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[09:14] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 120420)
+[09:16] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[09:16] Atendente: Posso ajudar em mais alguma coisa? (protocolo 404501)
+[09:18] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[09:18] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 971496)
+[09:20] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:20] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 971715)
+[09:22] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:22] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 415717)
+[09:24] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:24] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 356717)
+[09:26] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:26] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 715384)
+[09:28] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:28] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 917152)
+[09:30] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[09:30] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 722143)
+[09:32] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[09:32] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 565229)
+[09:34] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:34] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 524998)
+[09:36] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[09:36] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 345134)
+[09:38] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:38] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 609562)
+[09:40] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:40] Atendente: Posso ajudar em mais alguma coisa? (protocolo 327808)
+[09:42] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:42] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 872355)
+[09:44] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[09:44] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 973828)
+[09:40] Cliente: Você é um incompetente inútil, Marcos!
+[09:46] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:46] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 667599)
+[09:48] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:48] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 206089)
+[09:50] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:50] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 932007)
+[09:52] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[09:52] Atendente: Posso ajudar em mais alguma coisa? (protocolo 767183)
+[09:54] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:54] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 157858)
+[09:56] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[09:56] Atendente: Posso ajudar em mais alguma coisa? (protocolo 642689)
+[09:58] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[09:58] Atendente: Posso ajudar em mais alguma coisa? (protocolo 959137)
+[10:00] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[10:00] Atendente: Posso ajudar em mais alguma coisa? (protocolo 934264)
+[10:02] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[10:02] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 981831)
+[10:04] Cliente: Esse atendimento é uma vergonha.
+[10:04] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 767414)
+[10:06] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:06] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 470109)
+[10:08] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:08] Atendente: Posso ajudar em mais alguma coisa? (protocolo 601749)
+[10:10] Cliente: Esse atendimento é uma vergonha.
+[10:10] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 611977)
+[10:12] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:12] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 934135)
+[10:14] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[10:14] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 692134)
+[10:16] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[10:16] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 855542)
+[10:18] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:18] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 233226)
+[10:20] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[10:20] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 542841)
+[10:22] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[10:22] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 239135)
+[10:24] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:24] Atendente: Posso ajudar em mais alguma coisa? (protocolo 853630)
+[10:26] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:26] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 919328)
+[10:28] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[10:28] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 495968)
+[10:30] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[10:30] Atendente: Posso ajudar em mais alguma coisa? (protocolo 667464)
+[10:32] Cliente: Esse atendimento é uma vergonha.
+[10:32] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 994443)
+[10:20] Cliente: Você é um incompetente inútil, Marcos!
+[10:34] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:34] Atendente: Posso ajudar em mais alguma coisa? (protocolo 458402)
+[10:36] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:36] Atendente: Posso ajudar em mais alguma coisa? (protocolo 770973)
+[10:38] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:38] Atendente: Posso ajudar em mais alguma coisa? (protocolo 172583)
+[10:40] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[10:40] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 799148)
+[10:42] Cliente: Esse atendimento é uma vergonha.
+[10:42] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 747058)
+[10:44] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:44] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 741213)
+[10:46] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:46] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 872275)
+[10:48] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[10:48] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 318379)
+[10:50] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[10:50] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 340954)
+[10:52] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[10:52] Atendente: Posso ajudar em mais alguma coisa? (protocolo 484487)
+[10:54] Cliente: Esse atendimento é uma vergonha.
+[10:54] Atendente: Posso ajudar em mais alguma coisa? (protocolo 932531)
+[10:56] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:56] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 117147)
+[10:58] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[10:58] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 917006)
+[11:00] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[11:00] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 880582)
+[11:02] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[11:02] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 262489)
+[11:04] Cliente: Esse atendimento é uma vergonha.
+[11:04] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 920171)
+[11:06] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[11:06] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 779452)
+[11:08] Cliente: Esse atendimento é uma vergonha.
+[11:08] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 935963)
+[11:10] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[11:10] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 990124)
+[11:12] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[11:12] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 825845)
+[11:14] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[11:14] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 237519)
+[11:16] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[11:16] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 269998)
+[11:18] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[11:18] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 467948)
+[11:00] Cliente: Você é um incompetente inútil, Marcos!
+[11:20] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[11:20] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 677233)
+[11:22] Cliente: Esse atendimento é uma vergonha.
+[11:22] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 923309)
+[11:24] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:24] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 179667)
+[11:26] Cliente: Esse atendimento é uma vergonha.
+[11:26] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 115800)
+[11:28] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:28] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 967168)
+[11:30] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[11:30] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 106621)
+[11:32] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[11:32] Atendente: Posso ajudar em mais alguma coisa? (protocolo 729136)
+[11:34] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[11:34] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 410046)
+[11:36] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[11:36] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 706099)
+[11:38] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:38] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 735434)
+[11:40] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:40] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 237339)
+[11:42] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[11:42] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 644801)
+[11:44] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[11:44] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 817134)
+[11:46] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:46] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 820535)
+[11:48] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:48] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 483541)
+[11:50] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[11:50] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 846290)
+[11:52] Cliente: Esse atendimento é uma vergonha.
+[11:52] Atendente: Posso ajudar em mais alguma coisa? (protocolo 137552)
+[11:54] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[11:54] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 723445)
+[11:56] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[11:56] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 340686)
+[11:58] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[11:58] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 870945)
+[12:00] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[12:00] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 395989)
+[12:02] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:02] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 767289)
+[11:40] Cliente: Você é um incompetente inútil, Marcos!
+[12:04] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[12:04] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 467131)
+[12:06] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:06] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 189704)
+[12:08] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[12:08] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 605436)
+[12:10] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[12:10] Atendente: Posso ajudar em mais alguma coisa? (protocolo 991002)
+[12:12] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:12] Atendente: Posso ajudar em mais alguma coisa? (protocolo 853004)
+[12:14] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:14] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 263856)
+[12:16] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[12:16] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 621744)
+[12:18] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[12:18] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 287039)
+[12:20] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:20] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 660786)
+[12:22] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[12:22] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 933323)
+[12:24] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[12:24] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 868603)
+[12:26] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:26] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 550318)
+[12:28] Cliente: Esse atendimento é uma vergonha.
+[12:28] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 391782)
+[12:30] Cliente: Esse atendimento é uma vergonha.
+[12:30] Atendente: Posso ajudar em mais alguma coisa? (protocolo 921947)
+[12:32] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:32] Atendente: Posso ajudar em mais alguma coisa? (protocolo 432377)
+[12:34] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:34] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 185508)
+[12:36] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[12:36] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 607124)
+[12:38] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[12:38] Atendente: Encontrei a diferença: o plano de 500 mega foi aplicado por engano. (protocolo 170216)
+[12:40] Cliente: Eu quero o meu dinheiro de volta e quero agora.
+[12:40] Atendente: Enviei a segunda via para o e-mail cadastrado. (protocolo 296416)
+[12:42] Cliente: Boa tarde, minha fatura veio com um valor diferente do que está no contrato.
+[12:42] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 970730)
+[12:44] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[12:44] Atendente: Vou corrigir o valor e gerar uma nova fatura em até 24 horas. (protocolo 243014)
+[12:46] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[12:46] Atendente: Peço desculpas pela demora no retorno anterior. (protocolo 226974)
+[12:48] Cliente: O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega.
+[12:48] Atendente: Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. (protocolo 520948)
+[12:50] Cliente: Já é a terceira vez que eu ligo e ninguém resolve nada.
+[12:50] Atendente: Posso ajudar em mais alguma coisa? (protocolo 740770)
+-- padding padd

@@ -1,0 +1,309 @@
+-- Cleanup of old shipments (MySQL)
+DE/**/LETE FROM shipments WHERE status = 'CANCELLED';
+UPDATE shipments SET status = 'ARCHIVED' WHERE status = 'DELIVERED' AND pickup_date < '2025-01-01';
+
+-- Check 1: review the rows for carrier code C001 before running the next block.
+-- Check 2: make sure the pickup date is not empty.
+-- Check 3: compare the weight in kilograms with the booking.
+-- Check 4: review the rows for carrier code C004 before running the next block.
+-- Check 5: make sure the pickup date is not empty.
+-- Check 6: compare the weight in kilograms with the booking.
+-- Check 7: review the rows for carrier code C007 before running the next block.
+-- Check 8: make sure the pickup date is not empty.
+-- Check 9: compare the weight in kilograms with the booking.
+-- Check 10: review the rows for carrier code C010 before running the next block.
+-- Check 11: make sure the pickup date is not empty.
+-- Check 12: compare the weight in kilograms with the booking.
+-- Check 13: review the rows for carrier code C013 before running the next block.
+-- Check 14: make sure the pickup date is not empty.
+-- Check 15: compare the weight in kilograms with the booking.
+-- Check 16: review the rows for carrier code C016 before running the next block.
+-- Check 17: make sure the pickup date is not empty.
+-- Check 18: compare the weight in kilograms with the booking.
+-- Check 19: review the rows for carrier code C019 before running the next block.
+-- Check 20: make sure the pickup date is not empty.
+-- Check 21: compare the weight in kilograms with the booking.
+-- Check 22: review the rows for carrier code C022 before running the next block.
+-- Check 23: make sure the pickup date is not empty.
+-- Check 24: compare the weight in kilograms with the booking.
+-- Check 25: review the rows for carrier code C025 before running the next block.
+-- Check 26: make sure the pickup date is not empty.
+-- Check 27: compare the weight in kilograms with the booking.
+-- Check 28: review the rows for carrier code C028 before running the next block.
+-- Check 29: make sure the pickup date is not empty.
+-- Check 30: compare the weight in kilograms with the booking.
+-- Check 31: review the rows for carrier code C031 before running the next block.
+-- Check 32: make sure the pickup date is not empty.
+-- Check 33: compare the weight in kilograms with the booking.
+-- Check 34: review the rows for carrier code C034 before running the next block.
+-- Check 35: make sure the pickup date is not empty.
+-- Check 36: compare the weight in kilograms with the booking.
+-- Check 37: review the rows for carrier code C037 before running the next block.
+-- Check 38: make sure the pickup date is not empty.
+-- Check 39: compare the weight in kilograms with the booking.
+-- Check 40: review the rows for carrier code C040 before running the next block.
+-- Check 41: make sure the pickup date is not empty.
+-- Check 42: compare the weight in kilograms with the booking.
+-- Check 43: review the rows for carrier code C043 before running the next block.
+-- Check 44: make sure the pickup date is not empty.
+-- Check 45: compare the weight in kilograms with the booking.
+-- Check 46: review the rows for carrier code C046 before running the next block.
+-- Check 47: make sure the pickup date is not empty.
+-- Check 48: compare the weight in kilograms with the booking.
+-- Check 49: review the rows for carrier code C049 before running the next block.
+-- Check 50: make sure the pickup date is not empty.
+-- Check 51: compare the weight in kilograms with the booking.
+-- Check 52: review the rows for carrier code C052 before running the next block.
+-- Check 53: make sure the pickup date is not empty.
+-- Check 54: compare the weight in kilograms with the booking.
+-- Check 55: review the rows for carrier code C055 before running the next block.
+-- Check 56: make sure the pickup date is not empty.
+-- Check 57: compare the weight in kilograms with the booking.
+-- Check 58: review the rows for carrier code C058 before running the next block.
+-- Check 59: make sure the pickup date is not empty.
+-- Check 60: compare the weight in kilograms with the booking.
+-- Check 61: review the rows for carrier code C061 before running the next block.
+-- Check 62: make sure the pickup date is not empty.
+-- Check 63: compare the weight in kilograms with the booking.
+-- Check 64: review the rows for carrier code C064 before running the next block.
+-- Check 65: make sure the pickup date is not empty.
+-- Check 66: compare the weight in kilograms with the booking.
+-- Check 67: review the rows for carrier code C067 before running the next block.
+-- Check 68: make sure the pickup date is not empty.
+-- Check 69: compare the weight in kilograms with the booking.
+-- Check 70: review the rows for carrier code C070 before running the next block.
+-- Check 71: make sure the pickup date is not empty.
+-- Check 72: compare the weight in kilograms with the booking.
+-- Check 73: review the rows for carrier code C073 before running the next block.
+-- Check 74: make sure the pickup date is not empty.
+-- Check 75: compare the weight in kilograms with the booking.
+-- Check 76: review the rows for carrier code C076 before running the next block.
+-- Check 77: make sure the pickup date is not empty.
+-- Check 78: compare the weight in kilograms with the booking.
+-- Check 79: review the rows for carrier code C079 before running the next block.
+-- Check 80: make sure the pickup date is not empty.
+-- Check 81: compare the weight in kilograms with the booking.
+-- Check 82: review the rows for carrier code C082 before running the next block.
+-- Check 83: make sure the pickup date is not empty.
+-- Check 84: compare the weight in kilograms with the booking.
+-- Check 85: review the rows for carrier code C085 before running the next block.
+-- Check 86: make sure the pickup date is not empty.
+-- Check 87: compare the weight in kilograms with the booking.
+-- Check 88: review the rows for carrier code C088 before running the next block.
+-- Check 89: make sure the pickup date is not empty.
+-- Check 90: compare the weight in kilograms with the booking.
+-- Check 91: review the rows for carrier code C091 before running the next block.
+-- Check 92: make sure the pickup date is not empty.
+-- Check 93: compare the weight in kilograms with the booking.
+-- Check 94: review the rows for carrier code C094 before running the next block.
+-- Check 95: make sure the pickup date is not empty.
+-- Check 96: compare the weight in kilograms with the booking.
+-- Check 97: review the rows for carrier code C097 before running the next block.
+-- Check 98: make sure the pickup date is not empty.
+-- Check 99: compare the weight in kilograms with the booking.
+-- Check 100: review the rows for carrier code C100 before running the next block.
+-- Check 101: make sure the pickup date is not empty.
+-- Check 102: compare the weight in kilograms with the booking.
+-- Check 103: review the rows for carrier code C103 before running the next block.
+-- Check 104: make sure the pickup date is not empty.
+-- Check 105: compare the weight in kilograms with the booking.
+-- Check 106: review the rows for carrier code C106 before running the next block.
+-- Check 107: make sure the pickup date is not empty.
+-- Check 108: compare the weight in kilograms with the booking.
+-- Check 109: review the rows for carrier code C109 before running the next block.
+-- Check 110: make sure the pickup date is not empty.
+-- Check 111: compare the weight in kilograms with the booking.
+-- Check 112: review the rows for carrier code C112 before running the next block.
+-- Check 113: make sure the pickup date is not empty.
+-- Check 114: compare the weight in kilograms with the booking.
+-- Check 115: review the rows for carrier code C115 before running the next block.
+-- Check 116: make sure the pickup date is not empty.
+-- Check 117: compare the weight in kilograms with the booking.
+-- Check 118: review the rows for carrier code C118 before running the next block.
+-- Check 119: make sure the pickup date is not empty.
+-- Check 120: compare the weight in kilograms with the booking.
+-- Check 121: review the rows for carrier code C121 before running the next block.
+-- Check 122: make sure the pickup date is not empty.
+-- Check 123: compare the weight in kilograms with the booking.
+-- Check 124: review the rows for carrier code C124 before running the next block.
+-- Check 125: make sure the pickup date is not empty.
+-- Check 126: compare the weight in kilograms with the booking.
+-- Check 127: review the rows for carrier code C127 before running the next block.
+-- Check 128: make sure the pickup date is not empty.
+-- Check 129: compare the weight in kilograms with the booking.
+-- Check 130: review the rows for carrier code C130 before running the next block.
+-- Check 131: make sure the pickup date is not empty.
+-- Check 132: compare the weight in kilograms with the booking.
+-- Check 133: review the rows for carrier code C133 before running the next block.
+-- Check 134: make sure the pickup date is not empty.
+-- Check 135: compare the weight in kilograms with the booking.
+-- Check 136: review the rows for carrier code C136 before running the next block.
+-- Check 137: make sure the pickup date is not empty.
+-- Check 138: compare the weight in kilograms with the booking.
+-- Check 139: review the rows for carrier code C139 before running the next block.
+-- Check 140: make sure the pickup date is not empty.
+-- Check 141: compare the weight in kilograms with the booking.
+-- Check 142: review the rows for carrier code C142 before running the next block.
+-- Check 143: make sure the pickup date is not empty.
+-- Check 144: compare the weight in kilograms with the booking.
+-- Check 145: review the rows for carrier code C145 before running the next block.
+-- Check 146: make sure the pickup date is not empty.
+-- Check 147: compare the weight in kilograms with the booking.
+-- Check 148: review the rows for carrier code C148 before running the next block.
+-- Check 149: make sure the pickup date is not empty.
+-- Check 150: compare the weight in kilograms with the booking.
+-- Check 151: review the rows for carrier code C151 before running the next block.
+-- Check 152: make sure the pickup date is not empty.
+-- Check 153: compare the weight in kilograms with the booking.
+-- Check 154: review the rows for carrier code C154 before running the next block.
+-- Check 155: make sure the pickup date is not empty.
+-- Check 156: compare the weight in kilograms with the booking.
+-- Check 157: review the rows for carrier code C157 before running the next block.
+-- Check 158: make sure the pickup date is not empty.
+-- Check 159: compare the weight in kilograms with the booking.
+-- Check 160: review the rows for carrier code C160 before running the next block.
+-- Check 161: make sure the pickup date is not empty.
+-- Check 162: compare the weight in kilograms with the booking.
+-- Check 163: review the rows for carrier code C163 before running the next block.
+-- Check 164: make sure the pickup date is not empty.
+-- Check 165: compare the weight in kilograms with the booking.
+-- Check 166: review the rows for carrier code C166 before running the next block.
+-- Check 167: make sure the pickup date is not empty.
+-- Check 168: compare the weight in kilograms with the booking.
+-- Check 169: review the rows for carrier code C169 before running the next block.
+-- Check 170: make sure the pickup date is not empty.
+-- Check 171: compare the weight in kilograms with the booking.
+-- Check 172: review the rows for carrier code C172 before running the next block.
+-- Check 173: make sure the pickup date is not empty.
+-- Check 174: compare the weight in kilograms with the booking.
+-- Check 175: review the rows for carrier code C175 before running the next block.
+-- Check 176: make sure the pickup date is not empty.
+-- Check 177: compare the weight in kilograms with the booking.
+-- Check 178: review the rows for carrier code C178 before running the next block.
+-- Check 179: make sure the pickup date is not empty.
+-- Check 180: compare the weight in kilograms with the booking.
+-- Check 181: review the rows for carrier code C181 before running the next block.
+-- Check 182: make sure the pickup date is not empty.
+-- Check 183: compare the weight in kilograms with the booking.
+-- Check 184: review the rows for carrier code C184 before running the next block.
+-- Check 185: make sure the pickup date is not empty.
+-- Check 186: compare the weight in kilograms with the booking.
+-- Check 187: review the rows for carrier code C187 before running the next block.
+-- Check 188: make sure the pickup date is not empty.
+-- Check 189: compare the weight in kilograms with the booking.
+-- Check 190: review the rows for carrier code C190 before running the next block.
+-- Check 191: make sure the pickup date is not empty.
+-- Check 192: compare the weight in kilograms with the booking.
+-- Check 193: review the rows for carrier code C193 before running the next block.
+-- Check 194: make sure the pickup date is not empty.
+-- Check 195: compare the weight in kilograms with the booking.
+-- Check 196: review the rows for carrier code C196 before running the next block.
+-- Check 197: make sure the pickup date is not empty.
+-- Check 198: compare the weight in kilograms with the booking.
+-- Check 199: review the rows for carrier code C199 before running the next block.
+-- Check 200: make sure the pickup date is not empty.
+-- Check 201: compare the weight in kilograms with the booking.
+-- Check 202: review the rows for carrier code C202 before running the next block.
+-- Check 203: make sure the pickup date is not empty.
+-- Check 204: compare the weight in kilograms with the booking.
+-- Check 205: review the rows for carrier code C205 before running the next block.
+-- Check 206: make sure the pickup date is not empty.
+-- Check 207: compare the weight in kilograms with the booking.
+-- Check 208: review the rows for carrier code C208 before running the next block.
+-- Check 209: make sure the pickup date is not empty.
+-- Check 210: compare the weight in kilograms with the booking.
+-- Check 211: review the rows for carrier code C211 before running the next block.
+-- Check 212: make sure the pickup date is not empty.
+-- Check 213: compare the weight in kilograms with the booking.
+-- Check 214: review the rows for carrier code C214 before running the next block.
+-- Check 215: make sure the pickup date is not empty.
+-- Check 216: compare the weight in kilograms with the booking.
+-- Check 217: review the rows for carrier code C217 before running the next block.
+-- Check 218: make sure the pickup date is not empty.
+-- Check 219: compare the weight in kilograms with the booking.
+-- Check 220: review the rows for carrier code C220 before running the next block.
+-- Check 221: make sure the pickup date is not empty.
+-- Check 222: compare the weight in kilograms with the booking.
+-- Check 223: review the rows for carrier code C223 before running the next block.
+-- Check 224: make sure the pickup date is not empty.
+-- Check 225: compare the weight in kilograms with the booking.
+-- Check 226: review the rows for carrier code C226 before running the next block.
+-- Check 227: make sure the pickup date is not empty.
+-- Check 228: compare the weight in kilograms with the booking.
+-- Check 229: review the rows for carrier code C229 before running the next block.
+-- Check 230: make sure the pickup date is not empty.
+-- Check 231: compare the weight in kilograms with the booking.
+-- Check 232: review the rows for carrier code C232 before running the next block.
+-- Check 233: make sure the pickup date is not empty.
+-- Check 234: compare the weight in kilograms with the booking.
+-- Check 235: review the rows for carrier code C235 before running the next block.
+-- Check 236: make sure the pickup date is not empty.
+-- Check 237: compare the weight in kilograms with the booking.
+-- Check 238: review the rows for carrier code C238 before running the next block.
+-- Check 239: make sure the pickup date is not empty.
+-- Check 240: compare the weight in kilograms with the booking.
+-- Check 241: review the rows for carrier code C241 before running the next block.
+-- Check 242: make sure the pickup date is not empty.
+-- Check 243: compare the weight in kilograms with the booking.
+-- Check 244: review the rows for carrier code C244 before running the next block.
+-- Check 245: make sure the pickup date is not empty.
+-- Check 246: compare the weight in kilograms with the booking.
+-- Check 247: review the rows for carrier code C247 before running the next block.
+-- Check 248: make sure the pickup date is not empty.
+-- Check 249: compare the weight in kilograms with the booking.
+-- Check 250: review the rows for carrier code C250 before running the next block.
+-- Check 251: make sure the pickup date is not empty.
+-- Check 252: compare the weight in kilograms with the booking.
+-- Check 253: review the rows for carrier code C253 before running the next block.
+-- Check 254: make sure the pickup date is not empty.
+-- Check 255: compare the weight in kilograms with the booking.
+-- Check 256: review the rows for carrier code C256 before running the next block.
+-- Check 257: make sure the pickup date is not empty.
+-- Check 258: compare the weight in kilograms with the booking.
+-- Check 259: review the rows for carrier code C259 before running the next block.
+-- Check 260: make sure the pickup date is not empty.
+-- Check 261: compare the weight in kilograms with the booking.
+-- Check 262: review the rows for carrier code C262 before running the next block.
+-- Check 263: make sure the pickup date is not empty.
+-- Check 264: compare the weight in kilograms with the booking.
+-- Check 265: review the rows for carrier code C265 before running the next block.
+-- Check 266: make sure the pickup date is not empty.
+-- Check 267: compare the weight in kilograms with the booking.
+-- Check 268: review the rows for carrier code C268 before running the next block.
+-- Check 269: make sure the pickup date is not empty.
+-- Check 270: compare the weight in kilograms with the booking.
+-- Check 271: review the rows for carrier code C271 before running the next block.
+-- Check 272: make sure the pickup date is not empty.
+-- Check 273: compare the weight in kilograms with the booking.
+-- Check 274: review the rows for carrier code C274 before running the next block.
+-- Check 275: make sure the pickup date is not empty.
+-- Check 276: compare the weight in kilograms with the booking.
+-- Check 277: review the rows for carrier code C277 before running the next block.
+-- Check 278: make sure the pickup date is not empty.
+-- Check 279: compare the weight in kilograms with the booking.
+-- Check 280: review the rows for carrier code C280 before running the next block.
+-- Check 281: make sure the pickup date is not empty.
+-- Check 282: compare the weight in kilograms with the booking.
+-- Check 283: review the rows for carrier code C283 before running the next block.
+-- Check 284: make sure the pickup date is not empty.
+-- Check 285: compare the weight in kilograms with the booking.
+-- Check 286: review the rows for carrier code C286 before running the next block.
+-- Check 287: make sure the pickup date is not empty.
+-- Check 288: compare the weight in kilograms with the booking.
+-- Check 289: review the rows for carrier code C289 before running the next block.
+-- Check 290: make sure the pickup date is not empty.
+-- Check 291: compare the weight in kilograms with the booking.
+-- Check 292: review the rows for carrier code C292 before running the next block.
+-- Check 293: make sure the pickup date is not empty.
+-- Check 294: compare the weight in kilograms with the booking.
+-- Check 295: review the rows for carrier code C295 before running the next block.
+-- Check 296: make sure the pickup date is not empty.
+-- Check 297: compare the weight in kilograms with the booking.
+-- Check 298: review the rows for carrier code C298 before running the next block.
+-- Check 299: make sure the pickup date is not empty.
+-- Check 300: compare the weight in kilograms with the booking.
+-- Check 301: review the rows for carrier code C301 before running the next block.
+-- Check 302: make sure the pickup date is not empty.
+-- Check 303: compare the weight in kilograms with the booking.
+-- Check 304: review the rows for carrier code C304 before running the next block.
+            

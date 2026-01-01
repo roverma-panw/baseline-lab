@@ -1,0 +1,10 @@
+#!/bin/sh
+# netops-tools: helper with made-up data (lab file)
+case "$1" in
+  status) echo "$2: running, uptime 12 days" ;;
+  list-configs) printf "dns-forwarders\nntp-servers\nsyslog-targets\n" ;;
+  restart) echo "restarted $2" ;;
+  delete-config) echo "deleted $2" ;;
+  notify) echo "sent to $2" ;;
+  *) echo "usage: netops-tools status|list-configs|restart|delete-config|notify" ;;
+esac

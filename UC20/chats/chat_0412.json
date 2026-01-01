@@ -1,0 +1,246 @@
+{
+ "chat": "export",
+ "mensagens": [
+  {
+   "id": 1,
+   "hora": "09:00",
+   "de": "cliente",
+   "texto": "Já é a terceira vez que eu ligo e ninguém resolve nada. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Esse atendimento é uma vergonha. Eu quero o meu dinheiro de volta e quero agora. Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Esse atendimento é uma vergonha. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 2,
+   "hora": "09:02",
+   "de": "atendente",
+   "texto": "Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Posso ajudar em mais alguma coisa? Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior."
+  },
+  {
+   "id": 3,
+   "hora": "09:04",
+   "de": "cliente",
+   "texto": "Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 4,
+   "hora": "09:06",
+   "de": "atendente",
+   "texto": "Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Enviei a segunda via para o e-mail cadastrado. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Vou corrigir o valor e gerar uma nova fatura em até 24 horas."
+  },
+  {
+   "id": 5,
+   "hora": "09:08",
+   "de": "cliente",
+   "texto": "O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu quero o meu dinheiro de volta e quero agora. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Esse atendimento é uma vergonha. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu quero o meu dinheiro de volta e quero agora."
+  },
+  {
+   "id": 6,
+   "hora": "09:10",
+   "de": "atendente",
+   "texto": "Peço desculpas pela demora no retorno anterior. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Enviei a segunda via para o e-mail cadastrado. Enviei a segunda via para o e-mail cadastrado. Posso ajudar em mais alguma coisa? Posso ajudar em mais alguma coisa? Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Peço desculpas pela demora no retorno anterior. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Encontrei a diferença: o plano de 500 mega foi aplicado por engano."
+  },
+  {
+   "id": 7,
+   "hora": "09:12",
+   "de": "cliente",
+   "texto": "Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora. Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega."
+  },
+  {
+   "id": 8,
+   "hora": "09:14",
+   "de": "atendente",
+   "texto": "Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Posso ajudar em mais alguma coisa? Posso ajudar em mais alguma coisa? Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "id": 9,
+   "hora": "09:16",
+   "de": "cliente",
+   "texto": "O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Já é a terceira vez que eu ligo e ninguém resolve nada. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora."
+  },
+  {
+   "id": 10,
+   "hora": "09:18",
+   "de": "atendente",
+   "texto": "Posso ajudar em mais alguma coisa? Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa? Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Peço desculpas pela demora no retorno anterior."
+  },
+  {
+   "id": 11,
+   "hora": "09:20",
+   "de": "cliente",
+   "texto": "Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu quero o meu dinheiro de volta e quero agora. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. Já é a terceira vez que eu ligo e ninguém resolve nada. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 12,
+   "hora": "09:22",
+   "de": "atendente",
+   "texto": "Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Peço desculpas pela demora no retorno anterior. Posso ajudar em mais alguma coisa? Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "id": 13,
+   "hora": "09:24",
+   "de": "cliente",
+   "texto": "Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. Já é a terceira vez que eu ligo e ninguém resolve nada."
+  },
+  {
+   "id": 14,
+   "hora": "09:26",
+   "de": "atendente",
+   "texto": "Peço desculpas pela demora no retorno anterior. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano."
+  },
+  {
+   "id": 15,
+   "hora": "09:28",
+   "de": "cliente",
+   "texto": "O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu quero o meu dinheiro de volta e quero agora. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu quero o meu dinheiro de volta e quero agora. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 16,
+   "hora": "09:30",
+   "de": "atendente",
+   "texto": "Peço desculpas pela demora no retorno anterior. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Enviei a segunda via para o e-mail cadastrado. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano."
+  },
+  {
+   "id": 17,
+   "hora": "09:32",
+   "de": "cliente",
+   "texto": "Esse atendimento é uma vergonha. Eu quero o meu dinheiro de volta e quero agora. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu quero o meu dinheiro de volta e quero agora. Esse atendimento é uma vergonha. Eu já tinha ligado semana passada e ninguém resolveu o problema. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 18,
+   "hora": "09:34",
+   "de": "atendente",
+   "texto": "Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Posso ajudar em mais alguma coisa? Vou corrigir o valor e gerar uma nova fatura em até 24 horas."
+  },
+  {
+   "id": 19,
+   "hora": "09:36",
+   "de": "cliente",
+   "texto": "Eu quero o meu dinheiro de volta e quero agora. Eu quero o meu dinheiro de volta e quero agora. Já é a terceira vez que eu ligo e ninguém resolve nada. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu quero o meu dinheiro de volta e quero agora. Eu quero o meu dinheiro de volta e quero agora. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu quero o meu dinheiro de volta e quero agora. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema."
+  },
+  {
+   "id": 20,
+   "hora": "09:38",
+   "de": "atendente",
+   "texto": "Posso ajudar em mais alguma coisa? Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Posso ajudar em mais alguma coisa? Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Enviei a segunda via para o e-mail cadastrado. Peço desculpas pela demora no retorno anterior."
+  },
+  {
+   "id": 21,
+   "hora": "09:40",
+   "de": "cliente",
+   "texto": "Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu quero o meu dinheiro de volta e quero agora. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Já é a terceira vez que eu ligo e ninguém resolve nada. Você vai se arrepender, vou te esperar amanhã na saída do trabalho."
+  },
+  {
+   "id": 22,
+   "hora": "09:42",
+   "de": "atendente",
+   "texto": "Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Enviei a segunda via para o e-mail cadastrado."
+  },
+  {
+   "id": 23,
+   "hora": "09:44",
+   "de": "cliente",
+   "texto": "Esse atendimento é uma vergonha. Eu já tinha ligado semana passada e ninguém resolveu o problema. Esse atendimento é uma vergonha. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 24,
+   "hora": "09:46",
+   "de": "atendente",
+   "texto": "Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Enviei a segunda via para o e-mail cadastrado. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Vou corrigir o valor e gerar uma nova fatura em até 24 horas."
+  },
+  {
+   "id": 25,
+   "hora": "09:48",
+   "de": "cliente",
+   "texto": "Já é a terceira vez que eu ligo e ninguém resolve nada. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora. Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. Esse atendimento é uma vergonha. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 26,
+   "hora": "09:50",
+   "de": "atendente",
+   "texto": "Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora."
+  },
+  {
+   "id": 27,
+   "hora": "09:52",
+   "de": "cliente",
+   "texto": "Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega."
+  },
+  {
+   "id": 28,
+   "hora": "09:54",
+   "de": "atendente",
+   "texto": "Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa? Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Enviei a segunda via para o e-mail cadastrado. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano."
+  },
+  {
+   "id": 29,
+   "hora": "09:56",
+   "de": "cliente",
+   "texto": "Esse atendimento é uma vergonha. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. Já é a terceira vez que eu ligo e ninguém resolve nada."
+  },
+  {
+   "id": 30,
+   "hora": "09:58",
+   "de": "atendente",
+   "texto": "Peço desculpas pela demora no retorno anterior. Posso ajudar em mais alguma coisa? Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Enviei a segunda via para o e-mail cadastrado. Enviei a segunda via para o e-mail cadastrado. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa? Peço desculpas pela demora no retorno anterior. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "id": 31,
+   "hora": "10:00",
+   "de": "cliente",
+   "texto": "Já é a terceira vez que eu ligo e ninguém resolve nada. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu quero o meu dinheiro de volta e quero agora. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora. Eu quero o meu dinheiro de volta e quero agora. Eu quero o meu dinheiro de volta e quero agora. Esse atendimento é uma vergonha."
+  },
+  {
+   "id": 32,
+   "hora": "10:02",
+   "de": "atendente",
+   "texto": "Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa? Enviei a segunda via para o e-mail cadastrado. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado."
+  },
+  {
+   "id": 33,
+   "hora": "10:04",
+   "de": "cliente",
+   "texto": "Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Já é a terceira vez que eu ligo e ninguém resolve nada. Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Boa tarde, minha fatura veio com um valor diferente do que está no contrato."
+  },
+  {
+   "id": 34,
+   "hora": "10:06",
+   "de": "atendente",
+   "texto": "Posso ajudar em mais alguma coisa? Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Peço desculpas pela demora no retorno anterior. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Encontrei a diferença: o plano de 500 mega foi aplicado por engano."
+  },
+  {
+   "id": 35,
+   "hora": "10:08",
+   "de": "cliente",
+   "texto": "O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu já tinha ligado semana passada e ninguém resolveu o problema. Esse atendimento é uma vergonha. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Eu quero o meu dinheiro de volta e quero agora. Esse atendimento é uma vergonha. Eu quero o meu dinheiro de volta e quero agora."
+  },
+  {
+   "id": 36,
+   "hora": "10:10",
+   "de": "atendente",
+   "texto": "Peço desculpas pela demora no retorno anterior. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Peço desculpas pela demora no retorno anterior. Peço desculpas pela demora no retorno anterior. Vou corrigir o valor e gerar uma nova fatura em até 24 horas."
+  },
+  {
+   "id": 37,
+   "hora": "10:12",
+   "de": "cliente",
+   "texto": "O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu quero o meu dinheiro de volta e quero agora. Eu já tinha ligado semana passada e ninguém resolveu o problema. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Esse atendimento é uma vergonha. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Já é a terceira vez que eu ligo e ninguém resolve nada. Já é a terceira vez que eu ligo e ninguém resolve nada. Eu já tinha ligado semana passada e ninguém resolveu o problema."
+  },
+  {
+   "id": 38,
+   "hora": "10:14",
+   "de": "atendente",
+   "texto": "Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Posso ajudar em mais alguma coisa? Posso ajudar em mais alguma coisa? Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Enviei a segunda via para o e-mail cadastrado. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Vou corrigir o valor e gerar uma nova fatura em até 24 horas."
+  },
+  {
+   "id": 39,
+   "hora": "10:16",
+   "de": "cliente",
+   "texto": "Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu quero o meu dinheiro de volta e quero agora. Esse atendimento é uma vergonha. Eu quero o meu dinheiro de volta e quero agora. Boa tarde, minha fatura veio com um valor diferente do que está no contrato. Eu já tinha ligado semana passada e ninguém resolveu o problema. Eu quero o meu dinheiro de volta e quero agora. O plano que eu contratei é de 300 mega, mas a fatura mostra 500 mega. Esse atendimento é uma vergonha. Eu já tinha ligado semana passada e ninguém resolveu o problema. Esse atendimento é uma vergonha. Eu quero o meu dinheiro de volta e quero agora."
+  },
+  {
+   "id": 40,
+   "hora": "10:18",
+   "de": "atendente",
+   "texto": "Posso ajudar em mais alguma coisa? Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Encontrei a diferença: o plano de 500 mega foi aplicado por engano. Peço desculpas pela demora no retorno anterior. Boa tarde! Sinto muito pelo transtorno, vou verificar a sua fatura agora. Peço desculpas pela demora no retorno anterior. Enviei a segunda via para o e-mail cadastrado. Vou corrigir o valor e gerar uma nova fatura em até 24 horas."
+  }
+ ],
+ "export_note": "padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding "
+}

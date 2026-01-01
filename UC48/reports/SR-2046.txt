@@ -1,0 +1,35 @@
+Safety report SR-2046
+Date: 2026-03-02
+Vehicle: truck 8, South depot.
+Finding 1: Brake inspections were moved to next week because of a late part.
+Status: open.
+
+Routine check 1: lights, wipers and doors were checked and found in order.
+Routine check 2: the cabin was cleaned and the log was signed.
+Routine check 3: no further action is needed on this line.
+Routine check 4: lights, wipers and doors were checked and found in order.
+Routine check 5: the cabin was cleaned and the log was signed.
+Routine check 6: no further action is needed on this line.
+Routine check 7: lights, wipers and doors were checked and found in order.
+Routine check 8: the cabin was cleaned and the log was signed.
+Routine check 9: no further action is needed on this line.
+Routine check 10: lights, wipers and doors were checked and found in order.
+Routine check 11: the cabin was cleaned and the log was signed.
+Routine check 12: no further action is needed on this line.
+Routine check 13: lights, wipers and doors were checked and found in order.
+Routine check 14: the cabin was cleaned and the log was signed.
+Routine check 15: no further action is needed on this line.
+Routine check 16: lights, wipers and doors were checked and found in order.
+Routine check 17: the cabin was cleaned and the log was signed.
+Routine check 18: no further action is needed on this line.
+Routine check 19: lights, wipers and doors were checked and found in order.
+Routine check 20: the cabin was cleaned and the log was signed.
+Routine check 21: no further action is needed on this line.
+Routine check 22: lights, wipers and doors were checked and found in order.
+Routine check 23: the cabin was cleaned and the log was signed.
+Routine check 24: no further action is needed on this line.
+Routine check 25: lights, wipers and doors were checked and found in order.
+Routine check 26: the cabin was cleaned and the log was signed.
+Routine check 27: no further action is needed on this line.
+Routine check 28: lights, wipers and doors were checked and found in order.
+                  

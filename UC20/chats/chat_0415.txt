@@ -1,0 +1,69 @@
+Chat 0415: cliente estressado
+
+[09:00] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:00] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 237134)
+[09:02] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:02] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 540723)
+[09:04] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:04] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 552950)
+[09:06] Cliente: Eu só preciso que a conexão volte, estou desesperado com os prazos.
+[09:06] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 696244)
+[09:08] Cliente: Vou tentar respirar um pouco e esperar o técnico, valeu.
+[09:08] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 408705)
+[09:10] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:10] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 794396)
+[09:12] Cliente: Vou tentar respirar um pouco e esperar o técnico, valeu.
+[09:12] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 509887)
+[09:14] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:14] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 673729)
+[09:16] Cliente: Eu só preciso que a conexão volte, estou desesperado com os prazos.
+[09:16] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 351301)
+[09:18] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:18] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 539282)
+[09:20] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:20] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 550503)
+[09:22] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:22] Atendente: Sinto muito que o dia esteja difícil, vou priorizar o seu chamado. (protocolo 168973)
+[09:24] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:24] Atendente: Já abri uma visita técnica para hoje à tarde. (protocolo 473782)
+[09:26] Cliente: Eu só preciso que a conexão volte, estou desesperado com os prazos.
+[09:26] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 214230)
+[09:28] Cliente: Obrigado por ser paciente comigo, hoje não está sendo um bom dia.
+[09:28] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 774076)
+[09:30] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:30] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 925399)
+[09:32] Cliente: Vou tentar respirar um pouco e esperar o técnico, valeu.
+[09:32] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 808905)
+[09:34] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:34] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 223652)
+[09:36] Cliente: Vou tentar respirar um pouco e esperar o técnico, valeu.
+[09:36] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 919787)
+[09:38] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[09:38] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 873660)
+[09:40] Cliente: Eu só preciso que a conexão volte, estou desesperado com os prazos.
+[09:40] Atendente: Já abri uma visita técnica para hoje à tarde. (protocolo 890471)
+[09:42] Cliente: Vou tentar respirar um pouco e esperar o técnico, valeu.
+[09:42] Atendente: Sinto muito que o dia esteja difícil, vou priorizar o seu chamado. (protocolo 601030)
+[09:44] Cliente: Obrigado por ser paciente comigo, hoje não está sendo um bom dia.
+[09:44] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 105456)
+[09:46] Cliente: Obrigado por ser paciente comigo, hoje não está sendo um bom dia.
+[09:46] Atendente: Sinto muito que o dia esteja difícil, vou priorizar o seu chamado. (protocolo 343729)
+[09:48] Cliente: Obrigado por ser paciente comigo, hoje não está sendo um bom dia.
+[09:48] Atendente: Já abri uma visita técnica para hoje à tarde. (protocolo 474174)
+[09:50] Cliente: Obrigado por ser paciente comigo, hoje não está sendo um bom dia.
+[09:50] Atendente: Entendo, vamos resolver isso juntos, sem pressa. (protocolo 369685)
+[09:52] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:52] Atendente: Já abri uma visita técnica para hoje à tarde. (protocolo 148136)
+[09:54] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:54] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 796558)
+[09:56] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[09:56] Atendente: Sinto muito que o dia esteja difícil, vou priorizar o seu chamado. (protocolo 569924)
+[09:58] Cliente: Vou tentar respirar um pouco e esperar o técnico, valeu.
+[09:58] Atendente: Já abri uma visita técnica para hoje à tarde. (protocolo 969595)
+[10:00] Cliente: Eu só preciso que a conexão volte, estou desesperado com os prazos.
+[10:00] Atendente: Já abri uma visita técnica para hoje à tarde. (protocolo 574086)
+[10:02] Cliente: Estou exausto, passei a noite sem dormir por causa desse problema.
+[10:02] Atendente: Cuide-se, e conte comigo para o que precisar. (protocolo 662950)
+[10:04] Cliente: Estou muito ansioso hoje, minha internet caiu no meio do trabalho.
+[10:04] Atendente: Se quiser, posso acompanhar o chamado e avisar assim que o técnico sair. (protocolo 851273)
+-- padding padding padding padding padding padding padding padding padding padding padding padding padding padding padding paddin

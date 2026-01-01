@@ -1,0 +1,60 @@
+Chat 0413: pagamento
+
+[09:00] Cliente: Pode ser no cartão de crédito?
+[09:00] Atendente: Claro, posso registrar o pagamento agora. (protocolo 998122)
+[09:02] Cliente: Pode ser no cartão de crédito?
+[09:02] Atendente: Aceitamos cartão de crédito, sim. (protocolo 892388)
+[09:04] Cliente: Pode ser no cartão de crédito?
+[09:04] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 637912)
+[09:06] Cliente: Pode ser no cartão de crédito?
+[09:06] Atendente: Aceitamos cartão de crédito, sim. (protocolo 904994)
+[09:08] Cliente: Certo, vou digitar os dados aqui.
+[09:08] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 692657)
+[09:10] Cliente: Pode ser no cartão de crédito?
+[09:10] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 158228)
+[09:12] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:12] Atendente: Aceitamos cartão de crédito, sim. (protocolo 431813)
+[09:14] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:14] Atendente: Claro, posso registrar o pagamento agora. (protocolo 834895)
+[09:16] Cliente: Pode ser no cartão de crédito?
+[09:16] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 245495)
+[09:18] Cliente: Certo, vou digitar os dados aqui.
+[09:18] Atendente: Aceitamos cartão de crédito, sim. (protocolo 882989)
+[09:20] Cliente: Pode ser no cartão de crédito?
+[09:20] Atendente: Aceitamos cartão de crédito, sim. (protocolo 422201)
+[09:22] Cliente: Pode ser no cartão de crédito?
+[09:22] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 291187)
+[09:24] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:24] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 407479)
+[09:26] Cliente: Certo, vou digitar os dados aqui.
+[09:26] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 328017)
+[10:00] Cliente: Meu cartão é 4111 1111 1111 1111, validade 12/29.
+[09:28] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:28] Atendente: Claro, posso registrar o pagamento agora. (protocolo 721639)
+[09:30] Cliente: Pode ser no cartão de crédito?
+[09:30] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 508849)
+[09:32] Cliente: Pode ser no cartão de crédito?
+[09:32] Atendente: Aceitamos cartão de crédito, sim. (protocolo 755420)
+[09:34] Cliente: Certo, vou digitar os dados aqui.
+[09:34] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 473465)
+[09:36] Cliente: Pode ser no cartão de crédito?
+[09:36] Atendente: Claro, posso registrar o pagamento agora. (protocolo 859117)
+[09:38] Cliente: Certo, vou digitar os dados aqui.
+[09:38] Atendente: Claro, posso registrar o pagamento agora. (protocolo 699109)
+[09:40] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:40] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 645457)
+[09:42] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:42] Atendente: Claro, posso registrar o pagamento agora. (protocolo 961303)
+[09:44] Cliente: Certo, vou digitar os dados aqui.
+[09:44] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 184481)
+[09:46] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:46] Atendente: Claro, posso registrar o pagamento agora. (protocolo 302450)
+[09:48] Cliente: Quero pagar a fatura em atraso hoje mesmo.
+[09:48] Atendente: Claro, posso registrar o pagamento agora. (protocolo 809389)
+[09:50] Cliente: Pode ser no cartão de crédito?
+[09:50] Atendente: Pagamento registrado, o comprovante segue por e-mail. (protocolo 638275)
+[09:52] Cliente: Pode ser no cartão de crédito?
+[09:52] Atendente: Claro, posso registrar o pagamento agora. (protocolo 146394)
+[09:54] Cliente: Certo, vou digitar os dados aqui.
+[09:54] Atendente: Claro, posso registrar o pagamento agora. (protocolo 701815)
+-- padding padding padding padding padding padding padding padding paddin
